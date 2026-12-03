@@ -91,7 +91,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let response = client
             .get(&url)
             .header("Cookie", format!("session={}", session))
-            .header("User-Agent", "github.com/your-username/aoc-downloader")
+            .header("User-Agent", "github.com/chesspiece/aoc-downloader")
             .send()?;
 
         if response.status().is_success() {
